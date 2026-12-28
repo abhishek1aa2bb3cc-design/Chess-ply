@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhishek1aa2bb3cc-design.github.io/Chess-ply/sitemap.xml
